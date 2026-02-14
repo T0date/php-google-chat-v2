@@ -1,0 +1,10 @@
+services:
+  php:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    working_dir: /app
+    environment:
+      COMPOSER_ROOT_VERSION: 0.1.x-dev
+    volumes:
+      - ./:/app

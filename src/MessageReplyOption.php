@@ -1,0 +1,12 @@
+<?php
+
+declare(strict_types=1);
+
+namespace T0date\GoogleChat;
+
+enum MessageReplyOption: string
+{
+    case MESSAGE_REPLY_OPTION_UNSPECIFIED = 'MESSAGE_REPLY_OPTION_UNSPECIFIED';
+    case REPLY_MESSAGE_FALLBACK_TO_NEW_THREAD = 'REPLY_MESSAGE_FALLBACK_TO_NEW_THREAD';
+    case REPLY_MESSAGE_OR_FAIL = 'REPLY_MESSAGE_OR_FAIL';
+}
